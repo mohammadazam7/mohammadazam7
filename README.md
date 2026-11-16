@@ -1,68 +1,50 @@
 ## Mohammad Azam
 
-Data & ML engineer based in Mississauga, ON. I build the pipelines that make data
-trustworthy and the systems that put models into production.
+I build open-source tools for data and AI work: making it safe to let agents query
+databases, measuring whether retrieval and models actually work, and turning raw data
+into tables people can trust.
 
-Currently a **Data Engineer, Analytics & Business Intelligence at FGF Brands**, where I
-run reporting for multiple manufacturing plants. Before that I spent three years shipping data, ML and backend
-services for client products at Konarak Global Services. I hold a **Master of Applied
-Computing (AI)** from the University of Windsor.
+Data Engineer at FGF Brands in Toronto. Master of Applied Computing (AI), University of
+Windsor.
 
 [Portfolio](https://mohammadazam7.github.io/mohammadazam7/) ·
 [LinkedIn](https://www.linkedin.com/in/mohammad-azam) ·
 [Email](mailto:moham4e1@uwindsor.ca)
 
----
+### Tools you can use today
 
-### What I work on
+| | |
+|---|---|
+| **[querygate](https://github.com/mohammadazam7/querygate)** | A SQL firewall for AI agents. A model-written query runs only if it is one read, on allowed tables, away from denied columns, with a row limit. `pip install git+https://github.com/mohammadazam7/querygate` |
+| **[data-analyst-agent](https://github.com/mohammadazam7/data-analyst-agent)** | An agent that answers questions on a warehouse: writes SQL, checks it, runs it read-only and shows the query behind every number. Works with any OpenAI-compatible model. |
+| **[rag-eval-platform](https://github.com/mohammadazam7/rag-eval-platform)** | Retrieval with citations and an evaluation harness. On a 44-question benchmark plain BM25 found the right passage more often than hybrid search (the intervals overlap), and the README says so. |
 
-- **Data platforms.** Batch and streaming pipelines, dimensional modelling, data-quality
-  checks that fail loudly, and infrastructure as code on AWS and Azure.
-- **ML systems.** Feature pipelines, training and evaluation that can be reproduced,
-  and serving with real latency budgets.
-- **LLM applications.** Retrieval, evaluation of answer quality, and the serving
-  infrastructure underneath.
+### Being built in the open
 
-### Selected projects
-
-[![City Pulse, the interactive 3D explorer for nyc-taxi-data-lake](https://raw.githubusercontent.com/mohammadazam7/nyc-taxi-data-lake/main/docs/demo/city-pulse.png)](https://github.com/mohammadazam7/nyc-taxi-data-lake/blob/main/docs/demo/city-pulse.mp4)
-
-**City Pulse** ([live](https://mohammadazam7.github.io/nyc-taxi-data-lake/) · [demo video](https://github.com/mohammadazam7/nyc-taxi-data-lake/blob/main/docs/demo/city-pulse.mp4)):
-an interactive 3D explorer, built in React and three.js, for the analytics produced by the
-NYC taxi data lake.
-
-**Business intelligence & analytics** *(in progress, November to December 2026)*
-
-| Project | What it is | Stack |
+| Project | What it is | Next |
 |---|---|---|
-| [cloud-support-bi](https://github.com/mohammadazam7/cloud-support-bi) | Single source of truth for a cloud support organization: dbt star schema, governed metrics (response time, SLA attainment, backlog, CSAT), Looker dashboards with row-level access, and an automated weekly leadership report | SQL · BigQuery SQL · dbt · Looker · Python |
-| [cloud-finops-analytics](https://github.com/mohammadazam7/cloud-finops-analytics) | Cloud cost analytics on FOCUS billing data: cost models, spend forecasting with backtests, anomaly detection with root cause, and commitment savings planning | SQL · BigQuery SQL · dbt · Python · forecasting |
+| [clinical-data-lakehouse](https://github.com/mohammadazam7/clinical-data-lakehouse) | Synthetic FHIR patients to a de-identified OMOP warehouse in dbt | OMOP tables, Dec 13 |
+| [cloud-finops-analytics](https://github.com/mohammadazam7/cloud-finops-analytics) | Cloud cost models, forecasts with backtests, anomaly detection | Forecasting, Dec 11 |
+| [cloud-support-bi](https://github.com/mohammadazam7/cloud-support-bi) | Governed support metrics: dbt star schema, one definition per metric, LookML | Dashboards, Dec 4 |
+| [ml-research-agent](https://github.com/mohammadazam7/ml-research-agent) | An ML agent whose results are judged by tested code, with leakage checks | Core checks, Nov 24 |
+| [tiny-llm](https://github.com/mohammadazam7/tiny-llm) and [llm-inference-server](https://github.com/mohammadazam7/llm-inference-server) | A small GPT built to train on a CPU, and the server that will batch and stream it | Tokenizer, baseline server |
 
-**Data engineering**
+### Live demos
 
-| Project | What it is | Stack |
-|---|---|---|
-| [nyc-taxi-data-lake](https://github.com/mohammadazam7/nyc-taxi-data-lake) | S3 data lake for NYC TLC trips: idempotent ingest, PySpark cleaning with quarantine, Redshift star schema, data-quality alerts, Terraform, and a [live 3D explorer](https://mohammadazam7.github.io/nyc-taxi-data-lake/) | Python · PySpark · Glue · Athena · Redshift · Terraform · React · three.js |
-| [ecommerce-data-ai-platform](https://github.com/mohammadazam7/ecommerce-data-ai-platform) | *In progress.* Commerce data and ML platform on the public Olist marketplace data: data contracts, dbt marts, orchestration, customer lifetime value, delivery-delay analysis, ML models and experimentation | Python · SQL · dbt · scikit-learn · MLflow |
+- [City Pulse](https://mohammadazam7.github.io/nyc-taxi-data-lake/): 3D explorer for the NYC taxi data lake
+- [Vision Control Room](https://mohammadazam7.github.io/ai_multimodal_assistant/): real-time object detection timeline
 
-**Machine learning & AI**
+### How I work
 
-| Project | What it is | Stack |
-|---|---|---|
-| [ai_multimodal_assistant](https://github.com/mohammadazam7/ai_multimodal_assistant) | Real-time object detection on live camera feeds with multi-stream batching, metrics and Kubernetes autoscaling ([demo video](https://github.com/mohammadazam7/ai_multimodal_assistant/blob/main/docs/demo/demo.mp4)) | PyTorch · FastAPI · React · Kubernetes |
-| [rag-eval-platform](https://github.com/mohammadazam7/rag-eval-platform) | Retrieval-augmented QA with citations and an evaluation suite for recall, faithfulness and hallucination rate | Python · embeddings · BM25 · FastAPI |
-| [recsys-two-tower](https://github.com/mohammadazam7/recsys-two-tower) | Two-tower retrieval and ranking recommender with ANN search and offline metrics | PyTorch · FAISS · FastAPI |
-| [tiny-llm](https://github.com/mohammadazam7/tiny-llm) | *Starts Nov 16.* GPT-style language model with its own tokenizer and training pipeline, plus model-size vs. loss experiments | PyTorch |
-| [llm-inference-server](https://github.com/mohammadazam7/llm-inference-server) | *Starts Nov 15.* LLM serving with continuous batching, paged KV cache, INT8 quantization and streaming; serves tiny-llm checkpoints | Python · PyTorch |
+Results are measured before they are claimed, synthetic data is labelled, and when a
+number is worse than hoped it stays in the README. Issues marked
+[good first issue](https://github.com/search?q=user%3Amohammadazam7+label%3A%22good+first+issue%22+state%3Aopen&type=issues)
+are small on purpose; I reply to every one.
 
-**Full-stack**
+<details>
+<summary>Experience and earlier projects</summary>
 
-| Project | What it is | Stack |
-|---|---|---|
-| [Credify](https://github.com/mohammadazam7/Credify) | Compares credit cards across Canadian and U.S. banks with multi-criteria search | Java · Spring Boot · React · MySQL |
-| [Dental Inventory System](https://github.com/Akshat-31/Dental-Inventory-System) | Stock tracking, reorder alerts and procurement workflows for clinics (team project) | Django · React · MySQL |
-
-### Experience
+#### Experience
 
 **Data Engineer, Analytics & Business Intelligence** · FGF Brands · Toronto, ON · *Sep 2026 to present*
 <br>Previously Database & BI Co-op, Jan to Aug 2026
@@ -94,3 +76,44 @@ NYC taxi data lake.
 ---
 
 <sub>Open to data engineering, ML engineering and software engineering roles.</sub>
+
+#### All projects
+
+[![City Pulse, the interactive 3D explorer for nyc-taxi-data-lake](https://raw.githubusercontent.com/mohammadazam7/nyc-taxi-data-lake/main/docs/demo/city-pulse.png)](https://github.com/mohammadazam7/nyc-taxi-data-lake/blob/main/docs/demo/city-pulse.mp4)
+
+**City Pulse** ([live](https://mohammadazam7.github.io/nyc-taxi-data-lake/) · [demo video](https://github.com/mohammadazam7/nyc-taxi-data-lake/blob/main/docs/demo/city-pulse.mp4)):
+an interactive 3D explorer, built in React and three.js, for the analytics produced by the
+NYC taxi data lake.
+
+**Business intelligence & analytics** *(in progress, November to December 2026)*
+
+| Project | What it is | Stack |
+|---|---|---|
+| [cloud-support-bi](https://github.com/mohammadazam7/cloud-support-bi) | Single source of truth for a cloud support organization: dbt star schema, governed metrics (response time, SLA attainment, backlog, CSAT), Looker dashboards with row-level access, and an automated weekly leadership report | SQL · BigQuery SQL · dbt · Looker · Python |
+| [cloud-finops-analytics](https://github.com/mohammadazam7/cloud-finops-analytics) | Cloud cost analytics on FOCUS billing data: cost models, spend forecasting with backtests, anomaly detection with root cause, and commitment savings planning | SQL · BigQuery SQL · dbt · Python · forecasting |
+
+**Data engineering**
+
+| Project | What it is | Stack |
+|---|---|---|
+| [nyc-taxi-data-lake](https://github.com/mohammadazam7/nyc-taxi-data-lake) | S3 data lake for NYC TLC trips: idempotent ingest, PySpark cleaning with quarantine, Redshift star schema, data-quality alerts, Terraform, and a [live 3D explorer](https://mohammadazam7.github.io/nyc-taxi-data-lake/) | Python · PySpark · Glue · Athena · Redshift · Terraform · React · three.js |
+| [ecommerce-data-ai-platform](https://github.com/mohammadazam7/ecommerce-data-ai-platform) | *In progress.* Commerce data and ML platform on the public Olist marketplace data: data contracts, dbt marts, orchestration, customer lifetime value, delivery-delay analysis, ML models and experimentation | Python · SQL · dbt · scikit-learn · MLflow |
+
+**Machine learning & AI**
+
+| Project | What it is | Stack |
+|---|---|---|
+| [ai_multimodal_assistant](https://github.com/mohammadazam7/ai_multimodal_assistant) | Real-time object detection on live camera feeds with multi-stream batching, metrics and Kubernetes autoscaling ([demo video](https://github.com/mohammadazam7/ai_multimodal_assistant/blob/main/docs/demo/demo.mp4)) | PyTorch · FastAPI · React · Kubernetes |
+| [rag-eval-platform](https://github.com/mohammadazam7/rag-eval-platform) | Retrieval-augmented QA with citations and an evaluation suite for recall, faithfulness and hallucination rate | Python · embeddings · BM25 · FastAPI |
+| [recsys-two-tower](https://github.com/mohammadazam7/recsys-two-tower) | Two-tower retrieval and ranking recommender with ANN search and offline metrics | PyTorch · FAISS · FastAPI |
+| [tiny-llm](https://github.com/mohammadazam7/tiny-llm) | *In progress.* GPT-style language model with its own tokenizer and training pipeline, plus model-size vs. loss experiments | PyTorch |
+| [llm-inference-server](https://github.com/mohammadazam7/llm-inference-server) | *In progress.* LLM serving with continuous batching, paged KV cache, INT8 quantization and streaming; serves tiny-llm checkpoints | Python · PyTorch |
+
+**Full-stack**
+
+| Project | What it is | Stack |
+|---|---|---|
+| [Credify](https://github.com/mohammadazam7/Credify) | Compares credit cards across Canadian and U.S. banks with multi-criteria search | Java · Spring Boot · React · MySQL |
+| [Dental Inventory System](https://github.com/Akshat-31/Dental-Inventory-System) | Stock tracking, reorder alerts and procurement workflows for clinics (team project) | Django · React · MySQL |
+
+</details>
