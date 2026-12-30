@@ -11,23 +11,28 @@ Windsor.
 [LinkedIn](https://www.linkedin.com/in/mohammad-azam) ·
 [Email](mailto:moham4e1@uwindsor.ca)
 
-### Tools you can use today
+### Released
 
 | | |
 |---|---|
-| **[querygate](https://github.com/mohammadazam7/querygate)** | A SQL firewall for AI agents. A model-written query runs only if it is one read, on allowed tables, away from denied columns, with a row limit. `pip install git+https://github.com/mohammadazam7/querygate` |
-| **[data-analyst-agent](https://github.com/mohammadazam7/data-analyst-agent)** | An agent that answers questions on a warehouse: writes SQL, checks it, runs it read-only and shows the query behind every number. Works with any OpenAI-compatible model. |
-| **[rag-eval-platform](https://github.com/mohammadazam7/rag-eval-platform)** | Retrieval with citations and an evaluation harness. On a 44-question benchmark plain BM25 found the right passage more often than hybrid search (the intervals overlap), and the README says so. |
+| **[querygate](https://github.com/mohammadazam7/querygate)** 1.0.0 | A SQL firewall for AI agents. A model-written query runs only if it is one read, on allowed tables, away from denied columns, with a row limit. |
+| **[leakcheck](https://github.com/mohammadazam7/leakcheck)** 1.0.0 | Finds data leakage in a train/test split before you trust the score: rows copied to both sides, shared customer or patient IDs, a column that predicts the target on its own, and dates from after the prediction. A CLI, a pytest helper and GitHub Actions annotations. |
+| **[cloud-finops-analytics](https://github.com/mohammadazam7/cloud-finops-analytics)** 1.0.0 | Cloud cost analytics on FOCUS billing data: dbt cost models, spend forecasts with backtests, anomaly detection, attribution of a change in spend and commitment planning. |
+| **[ml-research-agent](https://github.com/mohammadazam7/ml-research-agent)** 1.0.0 | An agent that runs ML experiments in a sandbox, while tested code, not the model, computes every score, withholds leaking columns and compares against baselines. |
+
+Each is installable with `pip install git+https://github.com/mohammadazam7/NAME@v1.0.0`.
 
 ### Being built in the open
 
-| Project | What it is | Next |
+| Project | What it is | Release |
 |---|---|---|
-| [clinical-data-lakehouse](https://github.com/mohammadazam7/clinical-data-lakehouse) | Synthetic FHIR patients to a de-identified OMOP warehouse in dbt | OMOP tables, Dec 13 |
-| [cloud-finops-analytics](https://github.com/mohammadazam7/cloud-finops-analytics) | Cloud cost models, forecasts with backtests, anomaly detection | Forecasting, Dec 11 |
-| [cloud-support-bi](https://github.com/mohammadazam7/cloud-support-bi) | Governed support metrics: dbt star schema, one definition per metric, LookML | Dashboards, Dec 4 |
-| [ml-research-agent](https://github.com/mohammadazam7/ml-research-agent) | An ML agent whose results are judged by tested code, with leakage checks | Core checks, Nov 24 |
-| [tiny-llm](https://github.com/mohammadazam7/tiny-llm) and [llm-inference-server](https://github.com/mohammadazam7/llm-inference-server) | A small GPT built to train on a CPU, and the server that will batch and stream it | Tokenizer, baseline server |
+| [data-analyst-agent](https://github.com/mohammadazam7/data-analyst-agent) | Answers questions on a warehouse: writes SQL, checks it, runs it read-only and shows the query behind every number | Jan 2027 |
+| [llm-gateway](https://github.com/mohammadazam7/llm-gateway) | One OpenAI-compatible endpoint in front of many model providers, with fallback, circuit breakers, budgets, caching and tracing | Jan 2027 |
+| [ecommerce-data-ai-platform](https://github.com/mohammadazam7/ecommerce-data-ai-platform) | Data contracts, dbt marts and delivery-delay analysis on the public Olist marketplace data | Jan 2027 |
+| [warehouse-mcp](https://github.com/mohammadazam7/warehouse-mcp) | An MCP server that gives agents read-only, policy-checked, audited access to a warehouse | Jan 2027 |
+| [canada-job-market](https://github.com/mohammadazam7/canada-job-market) | Job Bank postings and Statistics Canada vacancy data in one DuckDB pipeline, with quality checks and a quarterly forecast | Jan 2027 |
+| [rag-eval-platform](https://github.com/mohammadazam7/rag-eval-platform) | Retrieval with citations and an evaluation harness; on a 44-question benchmark plain BM25 beat hybrid search, and the README says so | Feb 2027 |
+| [tiny-llm](https://github.com/mohammadazam7/tiny-llm) and [llm-inference-server](https://github.com/mohammadazam7/llm-inference-server) | A small GPT built to train on a CPU, and a server that batches and streams it | Feb 2027 |
 
 ### Live demos
 
@@ -37,7 +42,8 @@ Windsor.
 ### How I work
 
 Results are measured before they are claimed, synthetic data is labelled, and when a
-number is worse than hoped it stays in the README. Issues marked
+number is worse than hoped it stays in the README. Every change goes through an issue
+and a reviewed pull request. Issues marked
 [good first issue](https://github.com/search?q=user%3Amohammadazam7+label%3A%22good+first+issue%22+state%3Aopen&type=issues)
 are small on purpose; I reply to every one.
 
@@ -85,12 +91,12 @@ are small on purpose; I reply to every one.
 an interactive 3D explorer, built in React and three.js, for the analytics produced by the
 NYC taxi data lake.
 
-**Business intelligence & analytics** *(in progress, November to December 2026)*
+**Business intelligence & analytics**
 
 | Project | What it is | Stack |
 |---|---|---|
 | [cloud-support-bi](https://github.com/mohammadazam7/cloud-support-bi) | Single source of truth for a cloud support organization: dbt star schema, governed metrics (response time, SLA attainment, backlog, CSAT), Looker dashboards with row-level access, and an automated weekly leadership report | SQL · BigQuery SQL · dbt · Looker · Python |
-| [cloud-finops-analytics](https://github.com/mohammadazam7/cloud-finops-analytics) | Cloud cost analytics on FOCUS billing data: cost models, spend forecasting with backtests, anomaly detection with root cause, and commitment savings planning | SQL · BigQuery SQL · dbt · Python · forecasting |
+| [cloud-finops-analytics](https://github.com/mohammadazam7/cloud-finops-analytics) | 1.0.0. Cloud cost analytics on FOCUS billing data: cost models, spend forecasting with backtests, anomaly detection, attribution and commitment planning | SQL · BigQuery SQL · dbt · Python · forecasting |
 
 **Data engineering**
 
